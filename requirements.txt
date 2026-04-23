@@ -1,0 +1,5 @@
+openai-whisper
+pyaudio
+numpy==1.26.4
+deep-translator==1.11.4
+scipy==1.13.0
